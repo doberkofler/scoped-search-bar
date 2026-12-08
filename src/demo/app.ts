@@ -32,7 +32,7 @@ function mountSearchBar(): ScopedSearchBarInstance {
 		initialSearchTerm: 'reac...',
 		initialSelectedIds: ['west-coast', 'northeast', 'international', 'europe'],
 		placeholder: 'Search for topics, articles, users...',
-		onSearch: async (term, selectedScopeIds) => {
+		onSearch: async (term, selectedScopeIds): Promise<void> => {
 			appendEventLog(`onSearch | term=${term || '(empty)'} | scopes=${selectedScopeIds.join(',') || '(all)'}`);
 			// oxlint-disable-next-line promise/avoid-new -- demo intentionally simulates async search latency
 			await new Promise<void>((resolve) => {
