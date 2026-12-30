@@ -116,7 +116,7 @@ Instance methods:
 ```bash
 pnpm install
 pnpm run dev
-pnpm run ci
+pnpm run verify
 pnpm run integration-test
 pnpm run screenshot
 ```

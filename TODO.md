@@ -66,7 +66,7 @@ const links = routeLinks(input.links, layouts, (hours) => mapper.durationToWidth
 
 ### Verification
 
-- `pnpm run ci` passes
+- `pnpm run verify` passes
 - `pnpm run integration-test` passes
 - Add a unit test for `routeLinks` with lag: a link with positive lag should have its first anchor
   point shifted right
@@ -134,7 +134,7 @@ diamond.className = classes.join(' ');
 
 ### Verification
 
-- `pnpm run ci` passes
+- `pnpm run verify` passes
 - `pnpm run integration-test` passes
 - Add a unit test: task with `className: 'my-custom'` should have the class on the bar element
 - Add an integration test: task with a custom CSS class renders with the correct visual (e.g.,
